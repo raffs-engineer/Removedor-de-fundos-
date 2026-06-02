@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Output images or test images (optional, but keep it clean)
+*.png_sem_fundo.png
+*.png
+!mug1.jpg
+!newmug1.png
